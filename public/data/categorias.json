@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Hamburguesas",
+    "cantidadArticulos": 5,
+    "eliminado": false
+  },
+  {
+    "id": 2,
+    "nombre": "Pizzas",
+    "cantidadArticulos": 8,
+    "eliminado": false
+  },
+  {
+    "id": 3,
+    "nombre": "Bebidas",
+    "cantidadArticulos": 12,
+    "eliminado": false
+  },
+  {
+    "id": 4,
+    "nombre": "Bebidas Calientes",
+    "cantidadArticulos": 6,
+    "eliminado": false
+  },
+  {
+    "id": 5,
+    "nombre": "Acompañamientos",
+    "cantidadArticulos": 7,
+    "eliminado": false
+  },
+  {
+    "id": 6,
+    "nombre": "Postres",
+    "cantidadArticulos": 4,
+    "eliminado": false
+  }
+]

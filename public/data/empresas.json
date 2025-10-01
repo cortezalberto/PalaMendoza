@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "TechFood Solutions",
+    "razonSocial": "TechFood Solutions S.A.",
+    "cuil": 20345678901,
+    "eliminado": false
+  },
+  {
+    "id": 2,
+    "nombre": "Burger Master",
+    "razonSocial": "Burger Master International S.R.L.",
+    "cuil": 20456789012,
+    "eliminado": false
+  },
+  {
+    "id": 3,
+    "nombre": "Pizza Express",
+    "razonSocial": "Pizza Express Argentina S.A.",
+    "cuil": 20567890123,
+    "eliminado": false
+  },
+  {
+    "id": 4,
+    "nombre": "Café Delicias",
+    "razonSocial": "Café Delicias del Sur S.A.",
+    "cuil": 20678901234,
+    "eliminado": false
+  }
+]

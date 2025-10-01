@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "nombre": "Sucursal Centro",
+    "horarioApertura": "08:00",
+    "horarioCierre": "22:00",
+    "eliminado": false,
+    "empresaId": 1,
+    "empresa": "TechFood Solutions",
+    "domicilio": {
+      "id": 1,
+      "calle": "San Martin",
+      "numero": 123,
+      "cp": 5500,
+      "localidad": "Mendoza",
+      "provincia": "Mendoza",
+      "pais": "Argentina"
+    },
+    "cantidadCategorias": 5,
+    "cantidadPromociones": 3,
+    "abierta": true
+  },
+  {
+    "id": 2,
+    "nombre": "Sucursal Norte",
+    "horarioApertura": "09:00",
+    "horarioCierre": "23:00",
+    "eliminado": false,
+    "empresaId": 1,
+    "empresa": "TechFood Solutions",
+    "domicilio": {
+      "id": 2,
+      "calle": "Las Heras",
+      "numero": 456,
+      "cp": 5501,
+      "localidad": "Guaymallen",
+      "provincia": "Mendoza",
+      "pais": "Argentina"
+    },
+    "cantidadCategorias": 4,
+    "cantidadPromociones": 2,
+    "abierta": true
+  },
+  {
+    "id": 3,
+    "nombre": "Burger Master Centro",
+    "horarioApertura": "10:00",
+    "horarioCierre": "00:00",
+    "eliminado": false,
+    "empresaId": 2,
+    "empresa": "Burger Master",
+    "domicilio": {
+      "id": 3,
+      "calle": "Sarmiento",
+      "numero": 789,
+      "cp": 5500,
+      "localidad": "Mendoza",
+      "provincia": "Mendoza",
+      "pais": "Argentina"
+    },
+    "cantidadCategorias": 3,
+    "cantidadPromociones": 4,
+    "abierta": true
+  },
+  {
+    "id": 4,
+    "nombre": "Pizza Express Godoy Cruz",
+    "horarioApertura": "11:00",
+    "horarioCierre": "23:30",
+    "eliminado": false,
+    "empresaId": 3,
+    "empresa": "Pizza Express",
+    "domicilio": {
+      "id": 4,
+      "calle": "San Martin",
+      "numero": 2500,
+      "cp": 5501,
+      "localidad": "Godoy Cruz",
+      "provincia": "Mendoza",
+      "pais": "Argentina"
+    },
+    "cantidadCategorias": 6,
+    "cantidadPromociones": 5,
+    "abierta": true
+  },
+  {
+    "id": 5,
+    "nombre": "Café Delicias Peatonal",
+    "horarioApertura": "07:00",
+    "horarioCierre": "20:00",
+    "eliminado": false,
+    "empresaId": 4,
+    "empresa": "Café Delicias",
+    "domicilio": {
+      "id": 5,
+      "calle": "Peatonal Sarmiento",
+      "numero": 50,
+      "cp": 5500,
+      "localidad": "Mendoza",
+      "provincia": "Mendoza",
+      "pais": "Argentina"
+    },
+    "cantidadCategorias": 4,
+    "cantidadPromociones": 3,
+    "abierta": true
+  }
+]

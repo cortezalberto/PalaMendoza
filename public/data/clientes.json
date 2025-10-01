@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "nombre": "Juan Pérez",
+    "email": "juan.perez@email.com",
+    "telefono": "+54 11 1234-5678",
+    "domicilio": "Av. Corrientes 1234, CABA",
+    "fechaRegistro": "2024-01-15",
+    "totalPedidos": 15,
+    "eliminado": false
+  },
+  {
+    "id": 2,
+    "nombre": "María González",
+    "email": "maria.gonzalez@email.com",
+    "telefono": "+54 11 2345-6789",
+    "domicilio": "Av. Santa Fe 4567, CABA",
+    "fechaRegistro": "2024-02-20",
+    "totalPedidos": 8,
+    "eliminado": false
+  },
+  {
+    "id": 3,
+    "nombre": "Carlos Rodríguez",
+    "email": "carlos.rodriguez@email.com",
+    "telefono": "+54 11 3456-7890",
+    "domicilio": "Calle Falsa 123, CABA",
+    "fechaRegistro": "2024-03-10",
+    "totalPedidos": 22,
+    "eliminado": false
+  },
+  {
+    "id": 4,
+    "nombre": "Ana Martínez",
+    "email": "ana.martinez@email.com",
+    "telefono": "+54 11 4567-8901",
+    "domicilio": "Av. Belgrano 890, CABA",
+    "fechaRegistro": "2024-01-25",
+    "totalPedidos": 12,
+    "eliminado": false
+  },
+  {
+    "id": 5,
+    "nombre": "Luis Fernández",
+    "email": "luis.fernandez@email.com",
+    "telefono": "+54 11 5678-9012",
+    "domicilio": "Av. Rivadavia 2345, CABA",
+    "fechaRegistro": "2024-04-05",
+    "totalPedidos": 5,
+    "eliminado": false
+  }
+]

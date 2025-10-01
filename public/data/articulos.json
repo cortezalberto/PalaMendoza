@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "denominacion": "Pizza Margarita",
+    "precioVenta": 2500.00,
+    "precioCompra": 1200.00,
+    "stockActual": 50,
+    "stockMinimo": 10,
+    "stockMaximo": 100,
+    "unidadMedida": "unidad",
+    "categoria": "Comidas",
+    "categoriaId": 1,
+    "eliminado": false
+  },
+  {
+    "id": 2,
+    "denominacion": "Hamburguesa Completa",
+    "precioVenta": 1800.00,
+    "precioCompra": 900.00,
+    "stockActual": 35,
+    "stockMinimo": 15,
+    "stockMaximo": 80,
+    "unidadMedida": "unidad",
+    "categoria": "Comidas",
+    "categoriaId": 1,
+    "eliminado": false
+  },
+  {
+    "id": 3,
+    "denominacion": "Coca Cola 500ml",
+    "precioVenta": 800.00,
+    "precioCompra": 450.00,
+    "stockActual": 120,
+    "stockMinimo": 50,
+    "stockMaximo": 200,
+    "unidadMedida": "unidad",
+    "categoria": "Bebidas",
+    "categoriaId": 2,
+    "eliminado": false
+  },
+  {
+    "id": 4,
+    "denominacion": "Ensalada César",
+    "precioVenta": 1500.00,
+    "precioCompra": 700.00,
+    "stockActual": 25,
+    "stockMinimo": 10,
+    "stockMaximo": 50,
+    "unidadMedida": "unidad",
+    "categoria": "Comidas",
+    "categoriaId": 1,
+    "eliminado": false
+  },
+  {
+    "id": 5,
+    "denominacion": "Cerveza Quilmes 1L",
+    "precioVenta": 1200.00,
+    "precioCompra": 650.00,
+    "stockActual": 80,
+    "stockMinimo": 30,
+    "stockMaximo": 150,
+    "unidadMedida": "unidad",
+    "categoria": "Bebidas",
+    "categoriaId": 2,
+    "eliminado": false
+  },
+  {
+    "id": 6,
+    "denominacion": "Tarta de Chocolate",
+    "precioVenta": 1100.00,
+    "precioCompra": 550.00,
+    "stockActual": 15,
+    "stockMinimo": 5,
+    "stockMaximo": 30,
+    "unidadMedida": "unidad",
+    "categoria": "Postres",
+    "categoriaId": 3,
+    "eliminado": false
+  },
+  {
+    "id": 7,
+    "denominacion": "Helado Artesanal 1kg",
+    "precioVenta": 3500.00,
+    "precioCompra": 1800.00,
+    "stockActual": 20,
+    "stockMinimo": 8,
+    "stockMaximo": 40,
+    "unidadMedida": "kg",
+    "categoria": "Postres",
+    "categoriaId": 3,
+    "eliminado": false
+  }
+]
